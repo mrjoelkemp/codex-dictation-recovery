@@ -1,0 +1,5 @@
+/build/
+*.exe
+*.log
+install-state.json
+keybindings.before.json
