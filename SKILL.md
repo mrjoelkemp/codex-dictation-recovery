@@ -14,6 +14,7 @@ For setup:
 3. Run `scripts/test.ps1`. Then run `scripts/install.ps1 -ConfigureCodexShortcut` (omit the switch if the existing Codex binding already matches and should be left unmanaged).
 4. If keybindings changed, have the developer quit/reopen Codex. Do not kill Codex or interrupt their active work. Verify the helper process and its Startup shortcut.
 5. Ask for a short dictation test: double-tap, speak, single-tap to stop, then focus an empty text box and single-tap to recover. Confirm automatic insertion without a notification or message submission. Do not treat self-tests as physical-key proof.
+6. In the installation response, briefly state the configured key and the three gestures. Include this optional follow-up suggestion without making key customization a required setup step: "Want a different dictation key? Tell your agent: 'Change my dictation key to [desired key], keeping double-tap to start, single-tap to stop, and single-tap while idle to repeat the last dictation. Update the helper and Codex shortcut together and verify the gestures.'" If the user takes up that suggestion, follow the customization note above. No lifecycle hooks are needed for this follow-up.
 
 For updates, pull the requested revision, rerun tests, and run the installer. It preserves the first binding backup across reinstalls. For removal, run `scripts/uninstall.ps1`; it restores managed keybindings only if they have not subsequently changed.
 
