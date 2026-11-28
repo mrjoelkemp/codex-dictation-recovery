@@ -2,6 +2,10 @@
 
 Recover a completed Codex dictation after another window steals focus. A quiet Windows companion adds an idle single-tap recovery gesture to Codex's native dictation key.
 
+## Why
+
+I made this because losing focus during dictation meant repeating what I'd just said. This adds a single-tap way to recover the last transcript and keep going.
+
 ## Install with your agent
 
 Give your agent access to this private repository and ask:
@@ -52,3 +56,7 @@ This is an independent utility, not an official Codex extension. It reads `%USER
 Verified interactively with Codex Windows version 26.1120.6357.0 using a Right Control dictation shortcut: native start/stop, quiet single-tap insertion, and recovery after focus loss. Tests cover synthetic recording history, incomplete metadata, recording/completed eligibility, double-tap and stop exclusions, modifier chords, holds, focus checks, paste input layout, installation/reinstallation, startup removal, and preserving later keybinding changes. They do not inject keys into Codex; verify physical behavior after setup.
 
 Build outputs, local logs, recordings, transcripts, credentials, and machine-specific configuration do not belong in this repository.
+
+## License
+
+[MIT](LICENSE).
