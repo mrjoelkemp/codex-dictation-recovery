@@ -9,7 +9,7 @@ Read [README.md](README.md) for prerequisites, gestures, compatibility, and limi
 
 For setup:
 
-1. Confirm 64-bit Windows, desktop Codex, and the intended physical key. This version requires that key to emit Right Control and Codex's `globalDictationHold` binding to use `RightControl`. A standard Right Control key or a programmable key emitting Right Control works. Do not change keyboard firmware automatically. If the developer wants another key, explain this version's restriction before installation.
+1. Confirm 64-bit Windows, desktop Codex, and the intended physical key. Right Control is the default; a standard Right Control key or a programmable key emitting Right Control works. If the developer requests a different key, follow the [customization note](README.md#choosing-another-key): adapt the helper, installer assignment, native Codex binding, and relevant tests together rather than changing only Codex's shortcut. Do not change keyboard firmware automatically.
 2. Inspect only the relevant Codex keybindings. Preserve unrelated shortcuts. The installer with `-ConfigureCodexShortcut` backs up and replaces the `globalDictationHold` binding; explain any existing conflicting assignment before changing it. Installation authorization includes the helper and current-user startup setup.
 3. Run `scripts/test.ps1`. Then run `scripts/install.ps1 -ConfigureCodexShortcut` (omit the switch if the existing Codex binding already matches and should be left unmanaged).
 4. If keybindings changed, have the developer quit/reopen Codex. Do not kill Codex or interrupt their active work. Verify the helper process and its Startup shortcut.

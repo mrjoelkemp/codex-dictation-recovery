@@ -13,12 +13,16 @@ Cloning this repository and reading `SKILL.md` is sufficient for setup; permanen
 ## Requirements and behavior
 
 - Windows x64, .NET Framework 4.8, and the Codex desktop app. Build with the Windows-provided .NET Framework C# compiler; no NuGet packages or API keys are needed.
-- The dictation key must emit **Right Control**. Use a normal Right Control key or map a programmable keyboard key to it. This initial version does not support other hotkeys.
+- **Right Control is the default dictation key.** Use a normal Right Control key or map a programmable keyboard key to it. See the customization note below if you prefer another key.
 - **Double-tap:** Codex starts dictation. **Single tap during recording:** Codex stops and transcribes. **Single tap while idle:** recover the most recent completed global dictation into the focused text box after roughly 650 ms.
 - Recovery uses the clipboard and Ctrl+V. It does not press Enter or submit a message. No notification appears. The transcript remains on the clipboard.
 - Start the helper at Windows sign-in; open Codex normally. The helper remains resident until you exit it from its tray menu or sign out. It does not record audio, make network requests, or log typed text/transcripts.
 - Focus your desired text box before tapping. If the foreground window changes during the delay, recovery is skipped. A click within the same window is not detected. Elevated applications can block paste from this unelevated helper.
 - If a recording is cancelled outside the keyboard gesture, one idle tap may clear stale gesture state; a subsequent separate single tap recovers text. Repeated recovery taps intentionally paste repeated copies.
+
+## Choosing another key
+
+Right Control is a default, not a requirement for a particular keyboard. You can ask your agent to adapt the utility to another key supported by Codex's global dictation shortcuts. This is a source customization rather than a built-in setting: the agent should update the helper's key detection, the installer's shortcut assignment, and Codex's `globalDictationHold` binding together, then rebuild and verify all three gestures. Some keys or key combinations may require additional changes to modifier handling and tests; changing only Codex's shortcut will not move the recovery gesture.
 
 ## Manual setup
 
