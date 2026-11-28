@@ -8,11 +8,11 @@ I made this because losing focus during dictation meant repeating what I'd just 
 
 ## Install with your agent
 
-Give your agent access to this private repository and ask:
+Point your agent at this repository and ask:
 
 > Install Codex Dictation Recovery from this repository. Read SKILL.md and configure it on my Windows machine.
 
-Cloning this repository and reading `SKILL.md` is sufficient for setup; permanently installing the skill into Codex's skill directory is optional. Nothing needs to be committed to your application project. Each teammate needs GitHub access to this private repository.
+Cloning this repository and reading `SKILL.md` is sufficient for setup; permanently installing the skill into Codex's skill directory is optional. Nothing needs to be committed to your application project.
 
 ## Requirements and behavior
 
